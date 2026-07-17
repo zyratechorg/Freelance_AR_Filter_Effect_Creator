@@ -117,7 +117,8 @@ body:not(.light-theme) .theme-invert {
   background: linear-gradient(to right, var(--primary), var(--secondary));
   transition: width 0.3s ease;
 }
-.nav-link:hover::after {
+.nav-link:hover::after,
+.nav-link.active::after {
   width: 100%;
 }
 
